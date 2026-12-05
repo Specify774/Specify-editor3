@@ -44,13 +44,3 @@ jobs:
         with:
           name: Specify-Editer-APK
           path: ${{ env.APK_PATH }}
-
-- name: Set up Android SDK
-        uses: android-actions/setup-android@v4
-        with:
-          packages: 'platform-tools'
-
-      - name: Install Android SDK 35
-        run: |
-          sdkmanager "platforms;android-35"
-          sdkmanager "build-tools;35.0.0"
